@@ -1,0 +1,10 @@
+*.mp4
+__pycache__/
+*.pyc
+.vscode/
+venv/
+.venv/
+data/dataset/
+data/dataset_noaug/
+data/dataset_norefine_noaug/
+data/processed/
